@@ -1,0 +1,3 @@
+numpy
+httpx
+-r ../document-qa-rag/requirements.txt
