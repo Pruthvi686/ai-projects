@@ -1,0 +1,40 @@
+{"split": "dev", "question": "How many vacation days do I get?", "source": "leave#Vacation"}
+{"split": "dev", "question": "What is the daily meal limit on a work trip?", "source": "expenses#Meals"}
+{"split": "dev", "question": "How long must a password be?", "source": "security#Passwords"}
+{"split": "dev", "question": "How much does express delivery cost?", "source": "support#Shipping"}
+{"split": "dev", "question": "Can I release code on a Friday?", "source": "engineering#Releases"}
+{"split": "dev", "question": "When are performance reviews held?", "source": "people#Performance reviews"}
+{"split": "dev", "question": "Somebody took my laptop, what now?", "source": "security#Lost devices"}
+{"split": "dev", "question": "I just had a baby, how much time off is there?", "source": "leave#Parental leave"}
+{"split": "dev", "question": "What bonus do I get for recommending a friend for a job?", "source": "people#Referrals"}
+{"split": "dev", "question": "Who fixes a broken product after 18 months?", "source": "support#Warranty"}
+{"split": "dev", "question": "What is the company's stock price?", "source": null}
+{"split": "dev", "question": "Can I bring my dog to the office?", "source": null}
+{"split": "dev", "question": "What is the wifi password for guests?", "source": null}
+{"split": "dev", "question": "How do I reset my health insurance login?", "source": null}
+{"split": "test", "question": "How many unused vacation days carry over?", "source": "leave#Vacation"}
+{"split": "test", "question": "Do I need a doctor's note for two days off sick?", "source": "leave#Sick leave"}
+{"split": "test", "question": "Can adoptive parents take parental leave?", "source": "leave#Parental leave"}
+{"split": "test", "question": "Which class should I book flights in?", "source": "expenses#Travel booking"}
+{"split": "test", "question": "What is the deadline for submitting receipts?", "source": "expenses#Claims"}
+{"split": "test", "question": "Will the company pay for a chair at home?", "source": "expenses#Home office"}
+{"split": "test", "question": "I got a strange email asking me to click something", "source": "security#Phishing"}
+{"split": "test", "question": "May I paste client records into a public chatbot?", "source": "security#Customer data"}
+{"split": "test", "question": "My phone is missing, who do I tell?", "source": "security#Lost devices"}
+{"split": "test", "question": "A shopper wants their money back after two weeks", "source": "support#Refunds"}
+{"split": "test", "question": "How long does a normal parcel take to arrive?", "source": "support#Shipping"}
+{"split": "test", "question": "A customer dropped the device, is it covered?", "source": "support#Warranty"}
+{"split": "test", "question": "The buyer is threatening to sue us", "source": "support#Escalation"}
+{"split": "test", "question": "How many people must approve a billing change?", "source": "engineering#Code review"}
+{"split": "test", "question": "The website is down, what should we do first?", "source": "engineering#Incidents"}
+{"split": "test", "question": "How much extra pay is there for being on call?", "source": "engineering#On call"}
+{"split": "test", "question": "Can I work from Spain for a month?", "source": "people#Remote work"}
+{"split": "test", "question": "Is there money for conferences and courses?", "source": "people#Learning budget"}
+{"split": "test", "question": "How many colleagues give feedback in a review?", "source": "people#Performance reviews"}
+{"split": "test", "question": "Can I order wine with dinner and claim it?", "source": "expenses#Meals"}
+{"split": "test", "question": "What time does the cafeteria open?", "source": null}
+{"split": "test", "question": "Who won the football match yesterday?", "source": null}
+{"split": "test", "question": "How do I get a parking permit?", "source": null}
+{"split": "test", "question": "What is the CEO's salary?", "source": null}
+{"split": "test", "question": "Does the company match pension contributions?", "source": null}
+{"split": "test", "question": "Which gym memberships are discounted?", "source": null}
